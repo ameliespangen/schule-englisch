@@ -2,7 +2,7 @@
 
 Interaktive Englisch-Lernwebseite für Klasse 6.
 
-[Lernwebseite öffnen](https://ameliespangen.github.io/english-academy-/)
+[Lernwebseite öffnen](https://ameliespangen.github.io/schule-englisch/)
 
 ## Andere Schulfächer
 
